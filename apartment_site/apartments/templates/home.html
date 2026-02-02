@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Квартиралар</title>
+</head>
+<body>
+<h1>Квартиралар тизмеси</h1>
+
+{% for a in apartments %}
+    <div>
+        <h3>{{ a.title }}</h3>
+        <p>Дарек: {{ a.address }}</p>
+        <p>Баасы: {{ a.price }}</p>
+        <p>Бөлмө: {{ a.rooms }}</p>
+        <p>Аянты: {{ a.area }} м²</p>
+        <p>Этаж: {{ a.floor }}</p>
+        <p>Барбы: {{ a.is_available }}</p>
+    </div>
+    <hr>
+{% endfor %}
+
+</body>
+</html>
